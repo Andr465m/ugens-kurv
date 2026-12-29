@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ugens kurv</title>
+<meta name="description" content="Ugens tilbud på mad fra danske butikker samlet ét sted, med madplan og indkøbsliste.">
+<meta name="theme-color" content="#17523a">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+<header>
+  <div class="ramme">
+    <div><h1>Ugens kurv</h1><p id="status">Henter priser …</p></div>
+    <div class="hylde" aria-hidden="true">
+      <svg style="--b:48;--h:50"><use href="grafik.svg#tomat"/></svg>
+      <svg style="--b:118;--h:108"><use href="grafik.svg#kurv"/></svg>
+      <svg style="--b:68;--h:102"><use href="grafik.svg#maelk"/></svg>
+      <svg style="--b:78;--h:62"><use href="grafik.svg#ost"/></svg>
+      <svg style="--b:95;--h:76"><use href="grafik.svg#broed"/></svg>
+      <svg style="--b:46;--h:100"><use href="grafik.svg#flaske"/></svg>
+      <svg style="--b:51;--h:72"><use href="grafik.svg#daase"/></svg>
+      <svg style="--b:77;--h:74"><use href="grafik.svg#broccoli"/></svg>
+      <svg style="--b:43;--h:80"><use href="grafik.svg#frost"/></svg>
+      <svg style="--b:74;--h:54;margin-bottom:calc(var(--e)*-4)"><use href="grafik.svg#fisk"/></svg>
+      <svg style="--b:62;--h:50;margin-bottom:calc(var(--e)*-4)"><use href="grafik.svg#slik"/></svg>
+    </div>
+  </div>
+</header>
+<nav aria-label="Sider"><div class="ramme">
+  <button data-side="plan" aria-current="page">Madplan</button>
+  <button data-side="liste">Indkøbsliste <span id="antal"></span></button>
+  <button data-side="tilbud">Tilbud</button>
+</div></nav>
+<main class="ramme">
+  <p id="advarsel" role="alert" hidden></p>
+  <section id="plan">
+    <form id="valg">
+      <div><label for="personer">Personer</label><div class="tael"><button type="button" data-op="-1" aria-label="Færre personer">−</button><input type="number" id="personer" min="1" max="10" value="2"><button type="button" data-op="1" aria-label="Flere personer">+</button></div></div>
+      <div><label for="dage">Aftener</label><div class="tael"><button type="button" data-op="-1" aria-label="Færre aftener">−</button><input type="number" id="dage" min="1" max="7" value="5"><button type="button" data-op="1" aria-label="Flere aftener">+</button></div></div>
+      <div><label for="kost">Kost</label><select id="kost"><option value="alt">Alt</option><option value="gris">Uden gris</option><option value="okse">Uden okse</option><option value="fisk">Uden fisk</option><option value="vegetar">Vegetarisk</option></select></div>
+      <div><label for="tid">Tid i køkkenet</label><select id="tid"><option value="999">Al tid</option><option value="45">Højst 45 min.</option><option value="30">Højst 30 min.</option></select></div>
+      <div class="bred"><label for="budget">Budget i alt, kr.</label><input type="number" id="budget" min="0" step="1" placeholder="Valgfrit"></div>
+      <fieldset id="handl"><legend>Køb ind i</legend></fieldset>
+      <button class="primaer">Lav madplan</button>
+    </form>
+    <div id="sum" aria-live="polite"></div>
+    <ol id="retter"></ol>
+  </section>
+  <section id="liste" hidden><div id="indkoeb"></div></section>
+  <section id="tilbud" hidden>
+    <label class="skjult" for="soeg">Søg efter en vare eller et emne</label>
+    <div class="soegefelt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 3a7.500 7.500 0 1 0 4.600 13.400l4.900 4.900 1.400-1.400-4.900-4.900A7.500 7.500 0 0 0 10.500 3zm0 2a5.500 5.500 0 1 1 0 11 5.500 5.500 0 0 1 0-11z"/></svg>
+      <input type="search" id="soeg" placeholder="Søg, fx laks eller bage chokolade" autocomplete="off" enterkeyhint="search"></div>
+    <p id="tolket" class="svag" aria-live="polite" hidden></p>
+    <div id="under" hidden></div>
+    <fieldset id="fbutik"><legend class="skjult">Butikker, vælg en eller flere</legend></fieldset>
+    <fieldset id="fkat"><legend class="skjult">Kategori</legend></fieldset>
+    <div class="traflinje">
+      <p id="traf" aria-live="polite"></p><button type="button" class="lille" id="nulstil" hidden>Nulstil filtre</button>
+      <label class="flueben"><input type="checkbox" id="alkohol"> Vis varer med aldersgrænse</label>
+      <label class="sorter">Sortér <select id="sort"><option value="match" disabled>Bedste match</option><option value="rabat" selected>Største besparelse i %</option><option value="kroner">Største besparelse i kr.</option><option value="kilo">Laveste kilopris</option><option value="kilohoej">Højeste kilopris</option><option value="liter">Laveste literpris</option><option value="pris">Laveste pris</option><option value="prishoej">Højeste pris</option><option value="udloeb">Udløber først</option><option value="navn">Navn, A til Å</option></select></label>
+    </div>
+    <ul id="varer"></ul>
+    <button class="primaer" id="flere" hidden>Vis flere</button>
+  </section>
+</main>
+<dialog id="opskrift" aria-labelledby="retnavn"></dialog>
+<footer><div class="ramme">
+  <p><span id="prejtekst" hidden><a href="https://prej.dk">Data fra Prej</a> dækker de fleste butikker<span id="prejdato"></span>. </span><a href="https://shop.rema1000.dk/avisvarer">REMA 1000's priser</a> kommer fra kædens webshop og <a href="https://www.lidl.dk/c/tilbudsavis/s10013730">Lidls</a> fra lidl.dk.<span id="aviser"></span></p>
+  <p>Kilopriserne er regnet ud fra pakkens størrelse og kan være forkerte, hvis størrelsen er oplyst forkert. Tjek altid prisen i butikken.</p>
+  <p>Siden er ikke tilknyttet kæderne. Logoerne tilhører kæderne og viser kun, hvor en vare er fra.</p>
+</div></footer>
+<script src="soeg.js?v=2"></script>
+<script src="app.js?v=13"></script>
+</body>
+</html>

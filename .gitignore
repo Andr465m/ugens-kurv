@@ -1,0 +1,8 @@
+# Hentede priser. De hentes på ny ved hver opdatering og må ikke deles her.
+data/hentet/
+site/data.json
+# Personlig nøgle til Prej. Må aldrig lægges ud.
+.prej-noegle
+# Kun til denne pc
+__pycache__/
+.claude/

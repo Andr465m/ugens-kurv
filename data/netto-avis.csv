@@ -1,0 +1,96 @@
+side;navn;pris;min;maks;enhed;trykt;kategori;app;note
+1;Oksemørbrad, frost;69.95;500;500;g;139.90;Kød;;Pris pr. ½ kg. Maks. 3 stk. pr. kunde pr. dag
+1;Faxe Kondi eller Pepsi Max;9;1500;1500;ml;6.00;Drikke;;Maks. 6 stk. pr. variant. + pant
+2;KiMs chips maxipose eller 3-pak dip mix;15;42;255;g;357.14;Snacks;;
+2;Coca-Cola, Fanta eller Sprite, 24 x 33 cl;59;7920;7920;ml;7.45;Drikke;;Kun hele rammer. Maks. 6 rammer pr. variant. + pant
+3;Løgismose chips;16;100;125;g;160.00;Snacks;;
+3;Løgismose hummerbisque;35;400;400;g;87.50;Færdigmad;;
+3;Løgismose surdejsbaguette;29;350;350;g;82.86;Brød;;
+3;Løgismose bearnaisesauce;18;200;200;g;90.00;Kolonial;;
+3;Løgismose frilandsperlehøne, frost;149;1200;1400;g;124.17;Fjerkræ;;
+3;Løgismose økologisk piskefløde;15;250;250;ml;60.00;Mejeri;;
+3;Løgismose mørk chokolade;29;80;80;g;362.50;Snacks;;
+3;Løgismose espresso helbønner;42;200;200;g;210.00;Drikke;;
+4;Løgismose skiveost eller blå ost;25;125;150;g;200.00;Ost;;
+4;Løgismose rugkiks;30;180;180;g;166.67;Snacks;;
+4;Løgismose pesto, hummus, aioli eller haydari;20;150;200;g;133.33;Kolonial;;
+4;Løgismose kyllingenuggets, frost;39;300;300;g;130.00;Fjerkræ;;
+5;Salling Princip grønlandske rejer;59;300;700;g;196.67;Fisk;;
+5;Salling Princip sockeye, røget eller gravad laks;35;100;100;g;350.00;Fisk;;
+5;Premieur blinis;20;135;135;g;148.15;Brød;;
+5;Argentinske rødrejer eller gambas pil pil, frost;49;210;225;g;233.33;Fisk;;
+5;Navito blæksprutteringe, vannamei- eller tempurarejer, frost;25;200;500;g;125.00;Fisk;;
+5;Premieur hummer, frost;89;370;370;g;240.54;Fisk;;
+6;Velsmag friske blåmuslinger;25;1000;1000;g;;Fisk;;Sælges fra 30/12
+6;Løgismose østers, 9 stk. inkl. kniv;99;930;930;g;106.45;Fisk;;
+6;Kammuslinger, frost;49;150;150;g;326.67;Fisk;;
+6;Skagenfood fersk jomfruhummer;49;350;350;g;140.00;Fisk;;
+6;Salling Princip havtaskefilet;79;200;200;g;395.00;Fisk;;
+6;Netto fersk laksestykke;79;600;600;g;131.67;Fisk;;
+6;Skagenfood fersk kullerloins;59;300;300;g;196.67;Fisk;;
+6;Skagenfood fersk tunsteak;49;200;200;g;245.00;Fisk;;
+7;Salling Princip entrecote;69;250;250;g;276.00;Kød;;
+7;Netto ribeye;35;175;175;g;200.00;Kød;;
+7;Mørbrad af dansk gris;129;1650;2175;g;78.18;Kød;;
+7;Røget hamburgerryg eller bacon;24.95;500;500;g;49.90;Kød;;Pris pr. ½ kg
+8;Okseculotte;74.95;500;500;g;149.90;Kød;;Pris pr. ½ kg
+8;Netto entrecotes;169;900;900;g;187.78;Kød;;
+8;Kalvemørbrad eller fersk oksemørbrad;139.95;500;500;g;279.90;Kød;;Pris pr. ½ kg. Maks. 2 stk. pr. kunde pr. dag
+8;Salling Princip mignon af tyksteg;119;600;900;g;198.33;Kød;;
+8;Oksefilet;259;1600;2200;g;161.88;Kød;;
+9;La Campagna udenlandske specialiteter;10;50;250;g;200.00;Pålæg;;
+9;Netto hummus;10;175;210;g;57.14;Kolonial;;
+9;Netto oliven eller mini fuet;15;70;110;g;214.29;Kolonial;;
+9;Salling Princip surdejsfocaccia;15;250;250;g;60.00;Brød;;
+9;Tapas ostemarked;20;150;200;g;133.33;Ost;;
+9;Noel eller Netto udenlandske specialiteter;29;110;150;g;263.64;Pålæg;;
+10;Carrs kiks til ost;25;200;200;g;125.00;Snacks;;
+10;Castello, Montberg eller Tartare ost;15;100;125;g;150.00;Ost;;
+10;Castello hård ost eller Salling Princip vadehavsost;30;150;200;g;200.00;Ost;;
+10;Cheasy eller Riberhus skiveost;20;200;240;g;100.00;Ost;;
+10;H.C. Andersen eventyrost, brie eller Saint Albray;25;175;300;g;142.86;Ost;;
+10;Klovborg skæreost;65;765;1035;g;84.97;Ost;;
+11;Premier isbøtte eller Gelato Classico;30;440;900;ml;68.18;Dessert;;
+11;Ben & Jerry's eller Premier Is islagkage;40;465;1300;ml;86.02;Dessert;;
+11;Salling Princip brownie;39;285;285;g;136.84;Dessert;;
+11;Karen Volf kransekager eller petit fours;20;160;180;g;125.00;Dessert;;
+11;Salling Princip kransekagestænger, 2 stk.;35;180;180;g;194.44;Dessert;;
+11;Odense kransekagemasse;50;400;400;g;125.00;Dessert;;
+18;BKI formalet kaffe;39;300;400;g;130.00;Drikke;;
+18;Paradiso spray cream;15;250;250;g;60.00;Mejeri;;
+18;Amora instant kaffe;29;80;100;g;362.50;Drikke;;
+18;Starbucks kaffekapsler;29;10;10;stk;2.90;Drikke;;
+18;Black Coffee helbønner;65;400;400;g;162.50;Drikke;;
+19;Blåbær;12;125;125;g;96.00;Frugt og grønt;;
+19;Næmt granatæblekerner;14;80;80;g;175.00;Frugt og grønt;;
+19;Cantaloupemelon;25;1;1;stk;;Frugt og grønt;;
+19;Økologiske lime;10;3;3;stk;3.33;Frugt og grønt;;
+20;Danske krydderurter: persille, basilikum, purløg eller dild;9;1;1;stk;;Frugt og grønt;;
+20;Formodnede avocadoer;20;3;3;stk;6.67;Frugt og grønt;;
+20;Cherry blommetomater mix;20;300;300;g;66.67;Frugt og grønt;;
+20;ØGO økologiske portobellosvampe;20;250;250;g;80.00;Frugt og grønt;;
+20;Salling Princip babykartofler;15;700;700;g;21.43;Frugt og grønt;;
+21;Næmt spareribs;39;500;500;g;78.00;Kød;35;
+21;Andoni italiensk pizza, frost;20;402;439;g;49.75;Færdigmad;;
+21;Dr. Oetker Ristorante pizza, frost;25;320;375;g;78.13;Færdigmad;20;
+21;Bähncke marked;12;380;425;g;31.58;Kolonial;;
+21;Mou hønse- eller oksekødssuppe, frost;18;1000;1000;g;;Færdigmad;;
+21;Mou suppeboller, frost;45;700;1000;g;64.29;Færdigmad;;
+21;Salling Princip brioche hotdogbrød;25;270;270;g;92.59;Brød;;
+21;Pølsemesteren pølser;22;400;500;g;55.00;Kød;;
+22;Netto hakket oksekød 8-12% eller Burger Boost;39;350;400;g;114.14;Kød;;Hakket oksekød er 400 g
+22;Knorr sauce, 3-pak;10;66;108;g;151.52;Kolonial;;
+22;Dansk kyllingebrystfilet, inderfilet eller hakket kylling;35;400;700;g;87.50;Fjerkræ;;Filet er 400 g, hakket kylling 700 g
+22;Salling Princip brioche burgerboller;22;200;250;g;110.00;Brød;;
+22;Oyakata kopnudler;10;63;93;g;158.73;Færdigmad;;
+22;Knorr XXL snackpot;15;76;93;g;197.37;Færdigmad;;
+22;Bistronne kyllingemarked, frost;25;350;750;g;71.43;Fjerkræ;;
+23;Buko flødeost;10;200;200;g;50.00;Ost;;
+23;Valsølille juice;25;850;850;ml;29.41;Drikke;;+ pant
+23;Dava danske frilandsæg, 8 stk.;22;8;8;stk;2.75;Mejeri;;
+23;Fraiche eller creme fraiche;10;200;500;g;50.00;Mejeri;;
+24;Marabou gaveæske;50;165;165;g;303.03;Snacks;;
+24;KitKat plade;25;99;99;g;252.53;Snacks;20;
+24;KiMs nødder;59;325;1000;g;181.54;Snacks;;
+24;Kettle crispy chips;10;150;150;g;66.67;Snacks;;
+24;Tyrrells chips;15;150;150;g;100.00;Snacks;;

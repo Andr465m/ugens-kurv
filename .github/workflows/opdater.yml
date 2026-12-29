@@ -1,0 +1,81 @@
+# Henter nye priser og lægger siden på GitHub Pages.
+name: Opdater siden
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # UTC. Prejs natlige priser er klar senest 04.25.
+    - cron: "47 10 * * *"  # Henter det, der ikke lykkedes om morgenen.
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# To kørsler på samme tid ville bruge dobbelt af Prejs kvote.
+concurrency:
+  group: opdater
+
+jobs:
+  opdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.udgiv.outputs.page_url }}
+    env:
+      TZ: Europe/Copenhagen
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Find de priser frem, der allerede er hentet
+        uses: actions/cache/restore@v6
+        with:
+          path: data/hentet
+          key: priser-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: priser-
+
+      - name: Hent nye priser, og byg siden
+        run: python scripts/opdater.py
+        env:
+          PREJ_NOEGLE: ${{ secrets.PREJ_NOEGLE }}
+
+      # Også når noget går galt, så brugte Prej-kald ikke er spildt.
+      - name: Gem priserne til næste gang
+        if: always()
+        uses: actions/cache/save@v6
+        with:
+          path: data/hentet
+          key: priser-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Se, om GitHub Pages er slået til
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/pages" > /dev/null; then
+            echo "til=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Siden er bygget, men ikke lagt ud. Vælg GitHub Actions under Settings, Pages, Source, og kør den igen."
+          fi
+
+      - if: steps.pages.outputs.til == 'ja'
+        uses: actions/configure-pages@v6
+      - if: steps.pages.outputs.til == 'ja'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - if: steps.pages.outputs.til == 'ja'
+        id: udgiv
+        uses: actions/deploy-pages@v5
+
+      - name: Sig til, hvis en kilde har været nede i tre dage
+        run: python scripts/opdater.py --tjek
